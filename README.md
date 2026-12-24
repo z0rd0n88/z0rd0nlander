@@ -21,6 +21,7 @@ Plugin names are lowercase letters, numbers and hyphens only, and a plugin must 
 | github-panel | Your assigned GitHub issues in a pane | [z0rd0n88/claude-mod-ity](https://github.com/z0rd0n88/claude-mod-ity) |
 | compact-courier | A Compact button that summarizes with Haiku | [z0rd0n88/claude-mod-ity](https://github.com/z0rd0n88/claude-mod-ity) |
 | next-action-hero | Buttons for the choices Claude's last reply offered | [z0rd0n88/claude-mod-ity](https://github.com/z0rd0n88/claude-mod-ity) |
+| band-toggle | A 👀 button that hides or shows the panels above the prompt | [z0rd0n88/claude-mod-ity](https://github.com/z0rd0n88/claude-mod-ity) |
 | jev-pruner | Trims long Bash output with Jev | [z0rd0n88/jev-dev](https://github.com/z0rd0n88/jev-dev) |
 | yt-eval | YouTube videos into a fact-checked writeup | [z0rd0n88/yt-eval](https://github.com/z0rd0n88/yt-eval) |
 | my-skills | Personal skills plus credited third-party copies | [z0rd0n88/my-skills](https://github.com/z0rd0n88/my-skills) |

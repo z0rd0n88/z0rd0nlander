@@ -95,6 +95,18 @@
       "homepage": "https://github.com/z0rd0n88/claude-mod-ity"
     },
     {
+      "name": "band-toggle",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/z0rd0n88/claude-mod-ity.git",
+        "path": "mods/band-toggle",
+        "ref": "main"
+      },
+      "description": "A 👀 button in the prompt footer that hides or shows every mod's panel above the prompt.",
+      "author": { "name": "z0rd0n88" },
+      "homepage": "https://github.com/z0rd0n88/claude-mod-ity"
+    },
+    {
       "name": "jev-pruner",
       "source": {
         "source": "git-subdir",
